@@ -316,9 +316,6 @@ function Navbar() {
             
             {/* Quick links */}
             <div className="hidden sm:flex items-center space-x-4 font-medium text-slate-650 dark:text-slate-400">
-              <Link to="/mentor" className="text-amber-500 hover:text-amber-600 flex items-center gap-1">
-                <Sparkle className="h-3.5 w-3.5" /> Mentor Board
-              </Link>
               <Link to="/" className="hover:text-slate-900 dark:hover:text-white transition-colors">Home</Link>
               <Link to="/shop" className="hover:text-slate-900 dark:hover:text-white transition-colors">Shop</Link>
               <Link to="/orders" className="hover:text-slate-900 dark:hover:text-white transition-colors">Orders</Link>
@@ -3100,9 +3097,6 @@ export default function App() {
                   <Route path="/login" element={<LoginView />} />
                   <Route path="/register" element={<RegisterView />} />
 
-                  {/* Onboarding roadmap dashboard */}
-                  <Route path="/mentor" element={<MentorDashboard />} />
-
                   {/* Redirection fallback */}
                   <Route path="*" element={<Navigate to="/" replace />} />
                 </Routes>
@@ -3123,7 +3117,6 @@ export default function App() {
                       <Link to="/" className="block hover:text-teal-500 transition-colors">Store Catalog</Link>
                       <Link to="/cart" className="block hover:text-teal-500 transition-colors">Shopping Cart</Link>
                       <Link to="/orders" className="block hover:text-teal-500 transition-colors">Order History</Link>
-                      <Link to="/mentor" className="block hover:text-teal-500 transition-colors">Mentor Board</Link>
                     </div>
                   </div>
                   <div>
