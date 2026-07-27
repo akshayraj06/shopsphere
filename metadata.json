@@ -1,0 +1,6 @@
+{
+  "name": "ShopSphere",
+  "description": "A premium Full-Stack MERN E-Commerce platform with an elegant glassmorphic UI, featuring complete authentication, product search/filters, a shopping cart, wishlists, secure checkout, order history, and an interactive admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

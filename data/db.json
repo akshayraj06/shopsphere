@@ -1,0 +1,262 @@
+{
+  "users": [
+    {
+      "_id": "admin-user-id",
+      "name": "Admin User",
+      "email": "admin@shopsphere.com",
+      "password": "$2a$10$7R6v74B9rZ2qT4M3hE7I/OC3fQ/fA9FhG.oN883L/l7zW6lPzLw2q",
+      "role": "admin",
+      "createdAt": "2026-07-22T06:41:11.942Z"
+    },
+    {
+      "_id": "user-user-id",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "$2a$10$7R6v74B9rZ2qT4M3hE7I/OC3fQ/fA9FhG.oN883L/l7zW6lPzLw2q",
+      "role": "user",
+      "createdAt": "2026-07-22T06:41:11.943Z"
+    },
+    {
+      "_id": "jhp72ma",
+      "name": "Admin",
+      "email": "admin@gmail.com",
+      "password": "$2b$10$MqlPhwwvB1tffXbBt5E6lO2TuQIChBCGB5bUzechqcvixjfTczgne",
+      "role": "user",
+      "createdAt": "2026-07-27T13:17:14.082Z"
+    }
+  ],
+  "categories": [
+    {
+      "_id": "cat1",
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Gadgets and tech"
+    },
+    {
+      "_id": "cat2",
+      "name": "Fashion",
+      "slug": "fashion",
+      "description": "Trending apparel and style"
+    },
+    {
+      "_id": "cat3",
+      "name": "Home Living",
+      "slug": "home-living",
+      "description": "Modern furniture and kitchenware"
+    },
+    {
+      "_id": "cat4",
+      "name": "Accessories",
+      "slug": "accessories",
+      "description": "Bags, watches and jewelry"
+    }
+  ],
+  "products": [
+    {
+      "_id": "prod1",
+      "name": "AeroSound Max Headphones",
+      "description": "Premium hybrid active noise-cancelling over-ear headphones with high-fidelity spatial audio, plush memory foam earcups, brushed titanium accents, and a 40-hour battery life.",
+      "price": 299.99,
+      "category": "Electronics",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=600&auto=format&fit=crop"
+      ],
+      "stock": 14,
+      "ratings": 4.8,
+      "reviews": [
+        {
+          "user": "John Doe",
+          "rating": 5,
+          "comment": "Absolutely incredible sound and visual aesthetics! Feels so premium and noise cancellation is pure magic.",
+          "date": "2026-07-22T06:41:11.943Z"
+        }
+      ],
+      "createdAt": "2026-07-22T06:41:11.943Z"
+    },
+    {
+      "_id": "prod2",
+      "name": "Minimalist Chrono Watch",
+      "description": "A premium Japanese-quartz hybrid watch with a slim stainless-steel casing, scratch-resistant sapphire glass, and a fine Italian full-grain leather strap. Water resistant up to 50 meters.",
+      "price": 189,
+      "category": "Accessories",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=600&auto=format&fit=crop"
+      ],
+      "stock": 8,
+      "ratings": 4.7,
+      "reviews": [
+        {
+          "user": "Sarah Jenkins",
+          "rating": 5,
+          "comment": "Sleek and classy watch. Pairs well with both casual and formal wear.",
+          "date": "2026-07-22T08:15:00.000Z"
+        }
+      ],
+      "createdAt": "2026-07-22T06:41:11.943Z"
+    },
+    {
+      "_id": "prod3",
+      "name": "Urban Explorer Backpack",
+      "description": "Waterproof canvas utility backpack featuring a padded 16-inch laptop compartment, secure anti-theft secret pockets, and an ergonomic cooling back mesh layout.",
+      "price": 85,
+      "category": "Fashion",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?q=80&w=600&auto=format&fit=crop"
+      ],
+      "stock": 24,
+      "ratings": 4.5,
+      "reviews": [],
+      "createdAt": "2026-07-22T06:41:11.943Z"
+    },
+    {
+      "_id": "prod4",
+      "name": "Nordic Glass Water Carafe",
+      "description": "Artisanal hand-blown borosilicate glass carafe with an elegant geometric solid oak stopper lid. Perfect for infusing water, tea, or serving beverages in a modern home setup.",
+      "price": 42.5,
+      "category": "Home Living",
+      "images": [
+        "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?q=80&w=600&auto=format&fit=crop"
+      ],
+      "stock": 30,
+      "ratings": 4.9,
+      "reviews": [
+        {
+          "user": "Alex Mercer",
+          "rating": 5,
+          "comment": "Minimalist design perfection for my dining table. Solid build glass.",
+          "date": "2026-07-22T10:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-07-22T06:41:11.943Z"
+    },
+    {
+      "_id": "prod5",
+      "name": "Nova Ultra Smartwatch Series 7",
+      "description": "Next-gen AMOLED touchscreen smartwatch with heart rate monitoring, spO2 tracking, built-in GPS, multi-sport modes, and 10-day ultra battery endurance.",
+      "price": 249.99,
+      "category": "Electronics",
+      "images": [
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?q=80&w=600&auto=format&fit=crop",
+        "https://images.unsplash.com/photo-1434493789847-2f02dc6ca35d?q=80&w=600&auto=format&fit=crop"
+      ],
+      "stock": 12,
+      "ratings": 4.6,
+      "reviews": [],
+      "createdAt": "2026-07-22T09:00:00.000Z"
+    },
+    {
+      "_id": "prod6",
+      "name": "Classic Vintage Denim Jacket",
+      "description": "Handcrafted 100% organic cotton heavy-wash denim jacket featuring tailored brass buttons, deep utility chest pockets, and relaxed timeless silhouette.",
+      "price": 115,
+      "category": "Fashion",
+      "images": [
+        "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?q=80&w=600&auto=format&fit=crop"
+      ],
+      "stock": 18,
+      "ratings": 4.8,
+      "reviews": [],
+      "createdAt": "2026-07-22T09:10:00.000Z"
+    },
+    {
+      "_id": "prod7",
+      "name": "AromaMist Ceramic Diffuser",
+      "description": "Aesthetic matte ceramic ultrasonic essential oil diffuser with ambient warm LED lighting ring and whisper-quiet misting technology.",
+      "price": 58,
+      "category": "Home Living",
+      "images": [
+        "https://images.unsplash.com/photo-1602928321679-560bb453f190?q=80&w=600&auto=format&fit=crop"
+      ],
+      "stock": 22,
+      "ratings": 4.9,
+      "reviews": [],
+      "createdAt": "2026-07-22T09:20:00.000Z"
+    },
+    {
+      "_id": "prod8",
+      "name": "SolShade Polarized Sunglasses",
+      "description": "Lightweight aircraft-grade aluminum frame sunglasses equipped with HD TAC polarized UV400 lenses and spring-hinged comfortable temples.",
+      "price": 79.95,
+      "category": "Accessories",
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=600&auto=format&fit=crop"
+      ],
+      "stock": 40,
+      "ratings": 4.7,
+      "reviews": [],
+      "createdAt": "2026-07-22T09:30:00.000Z"
+    }
+  ],
+  "carts": {
+    "jhp72ma": []
+  },
+  "wishlists": {},
+  "orders": [
+    {
+      "_id": "ord-3srebc6",
+      "userId": "jhp72ma",
+      "items": [
+        {
+          "product": {
+            "_id": "prod3",
+            "name": "Urban Explorer Backpack",
+            "description": "Waterproof canvas utility backpack featuring a padded 16-inch laptop compartment, secure anti-theft secret pockets, and an ergonomic cooling back mesh layout.",
+            "price": 85,
+            "category": "Fashion",
+            "images": [
+              "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=600&auto=format&fit=crop",
+              "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?q=80&w=600&auto=format&fit=crop"
+            ],
+            "stock": 25,
+            "ratings": 4.5,
+            "reviews": [],
+            "createdAt": "2026-07-22T06:41:11.943Z"
+          },
+          "quantity": 1
+        },
+        {
+          "product": {
+            "_id": "prod1",
+            "name": "AeroSound Max Headphones",
+            "description": "Premium hybrid active noise-cancelling over-ear headphones with high-fidelity spatial audio, plush memory foam earcups, brushed titanium accents, and a 40-hour battery life.",
+            "price": 299.99,
+            "category": "Electronics",
+            "images": [
+              "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=600&auto=format&fit=crop",
+              "https://images.unsplash.com/photo-1583394838336-acd977736f90?q=80&w=600&auto=format&fit=crop",
+              "https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=600&auto=format&fit=crop"
+            ],
+            "stock": 15,
+            "ratings": 4.8,
+            "reviews": [
+              {
+                "user": "John Doe",
+                "rating": 5,
+                "comment": "Absolutely incredible sound and visual aesthetics! Feels so premium and noise cancellation is pure magic.",
+                "date": "2026-07-22T06:41:11.943Z"
+              }
+            ],
+            "createdAt": "2026-07-22T06:41:11.943Z"
+          },
+          "quantity": 1
+        }
+      ],
+      "shippingAddress": {
+        "name": "Admin",
+        "address": "asdfghj",
+        "city": "asdfghj",
+        "postalCode": "9413",
+        "phone": "4545454545"
+      },
+      "paymentMethod": "Cash on Delivery",
+      "paymentStatus": "Pending",
+      "totalAmount": 384.99,
+      "status": "Pending",
+      "createdAt": "2026-07-27T13:20:44.543Z"
+    }
+  ]
+}
